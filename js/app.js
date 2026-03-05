@@ -12,8 +12,8 @@ if(parcelas > 24)
 }
 
 let resultado1 = Number(valor) * Number(percentual / 100);
-let resultado2 = Number(valor) + Number(percentual);
-let resultado3 = Number(resultado) / Number(parcelas);
+let resultado2 = Number(valor) + Number(resultado1);
+let resultado3 = Number(resultado2) / Number(parcelas);
 
 window.document.writeln(`valor total com juros: R$${resultado2}`);
 window.document.writeln(`Valor do juros: ${resultado1}%`);
